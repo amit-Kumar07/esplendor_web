@@ -1,0 +1,6 @@
+{
+  "name": "Esplendor | Luxury Real Estate & Architectural Villas",
+  "description": "Naturally Distinguished. Design-led private villas shaped by thoughtful architecture, natural landscapes, and lasting comfort in Goa.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

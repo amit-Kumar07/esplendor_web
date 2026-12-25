@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Esplendor | Luxury Real Estate & Architectural Villas</title>
+    <meta name="description" content="Naturally Distinguished. Design-led private villas shaped by thoughtful architecture, natural landscapes, and lasting comfort in Goa." />
+    <meta property="og:title" content="Esplendor | Luxury Real Estate & Architectural Villas" />
+    <meta property="og:description" content="Naturally Distinguished. Design-led private villas shaped by thoughtful architecture, natural landscapes, and lasting comfort in Goa." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://esplendor.luxury" />
+    <meta property="og:image" content="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&h=630&q=85" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Esplendor Architectural Sanctuary in Goa" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Esplendor | Luxury Real Estate & Architectural Villas" />
+    <meta name="twitter:description" content="Naturally Distinguished. Design-led private villas shaped by thoughtful architecture, natural landscapes, and lasting comfort in Goa." />
+    <meta name="twitter:image" content="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&h=630&q=85" />
+    <link rel="canonical" href="https://esplendor.luxury" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+      // Gracefully stub Vite HMR WebSocket in Cloud Run iframe dev environment where HMR is disabled
+      (function() {
+        if (typeof window !== 'undefined' && window.WebSocket) {
+          var OriginalWS = window.WebSocket;
+          window.WebSocket = function(url, protocols) {
+            var isHmr = (protocols === 'vite-hmr') ||
+              (Array.isArray(protocols) && protocols.indexOf('vite-hmr') !== -1) ||
+              (typeof url === 'string' && (url.indexOf('token=') !== -1 || url.indexOf('vite') !== -1));
+
+            if (isHmr) {
+              var listeners = {};
+              var socket = {
+                readyState: 1, // WebSocket.OPEN
+                OPEN: 1,
+                CLOSED: 3,
+                CLOSING: 2,
+                CONNECTING: 0,
+                addEventListener: function(event, fn) {
+                  listeners[event] = listeners[event] || [];
+                  listeners[event].push(fn);
+                  if (event === 'open') {
+                    setTimeout(function() { try { fn({ type: 'open' }); } catch(e){} }, 0);
+                  }
+                },
+                removeEventListener: function(event, fn) {
+                  if (listeners[event]) {
+                    listeners[event] = listeners[event].filter(function(f) { return f !== fn; });
+                  }
+                },
+                send: function() {},
+                close: function() {
+                  socket.readyState = 3;
+                }
+              };
+              return socket;
+            }
+            return new OriginalWS(url, protocols);
+          };
+          window.WebSocket.prototype = OriginalWS.prototype;
+          window.WebSocket.OPEN = OriginalWS.OPEN || 1;
+          window.WebSocket.CLOSED = OriginalWS.CLOSED || 3;
+          window.WebSocket.CLOSING = OriginalWS.CLOSING || 2;
+          window.WebSocket.CONNECTING = OriginalWS.CONNECTING || 0;
+        }
+
+        function shouldSuppress(msg, src, err) {
+          var str = (String(msg || '') + ' ' + String(src || '') + ' ' + String(err && err.stack ? err.stack : '')).toLowerCase();
+          return str.indexOf('@vite/client') !== -1 || str.indexOf('websocket') !== -1 || str.indexOf('vite-hmr') !== -1 || str.indexOf('failed to fetch') !== -1;
+        }
+        window.addEventListener('error', function(event) {
+          if (shouldSuppress(event.message, event.filename, event.error)) {
+            event.preventDefault();
+            event.stopImmediatePropagation();
+            return true;
+          }
+        }, true);
+        window.addEventListener('unhandledrejection', function(event) {
+          if (shouldSuppress(event.reason, '', event.reason)) {
+            event.preventDefault();
+            event.stopImmediatePropagation();
+          }
+        }, true);
+      })();
+    </script>
+  </head>
+  <body class="bg-[#FAF8F5] text-[#111111] antialiased selection:bg-[#AE793B] selection:text-white">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+
+
+
+

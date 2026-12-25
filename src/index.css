@@ -1,0 +1,83 @@
+@import "tailwindcss";
+
+@theme {
+  /* Official Primary — Gold (Locked brand palette) */
+  --color-brand-gold: #AE793B;
+  --color-brand-gold-light: #F2DC92;
+  --color-brand-gold-dark: #AE793B;
+
+  /* Official Primary — Green (Nature & balance accent) */
+  --color-brand-green-light: #99B17B;
+  --color-brand-green-deep: #4B7643;
+  --color-brand-green: #4B7643;
+
+  /* Official Secondary & Neutrals (Light Ivory / White / Black) */
+  --color-neutral-ivory: #FAF8F5;
+  --color-neutral-surface: #F5F3EF;
+  --color-neutral-card: #FFFFFF;
+  --color-neutral-border: #E8E4DC;
+
+  /* Dark neutrals / Black (Minimalism, Footer, Overlays) */
+  --color-charcoal-base: #111111;
+  --color-charcoal-muted: #555555;
+  --color-charcoal-dark: #0D0D0D;
+
+  /* Clean semantic fallbacks mapping to the official system */
+  --color-cool-slate: #FAF8F5;
+  --color-cool-sage: #F5F3EF;
+  --color-cool-teal: #FAF8F5;
+  --color-cool-celadon: #E8E4DC;
+  --color-mid-linen: #FAF8F5;
+  --color-mid-sand: #F5F3EF;
+  --color-warm-yellow: #FAF8F5;
+  --color-warm-orange: #F5F3EF;
+  --color-warm-pink: #FAF8F5;
+  --color-warm-terracotta: #E8E4DC;
+}
+
+@layer base {
+  body {
+    font-family: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    color: var(--color-charcoal-base);
+    background-color: var(--color-neutral-ivory);
+  }
+
+  /* Official Typography: Baloo 2 ExtraBold for headlines */
+  h1, h2, h3, h4, .font-heading {
+    font-family: 'Baloo 2', cursive, sans-serif;
+    font-weight: 800;
+  }
+
+  /* Subheadings & body copy in Poppins */
+  h5, h6, .font-subheading {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+  }
+
+  p, span, button, input, textarea, a, .font-body {
+    font-family: 'Poppins', sans-serif;
+  }
+}
+
+@keyframes shimmer {
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+/* Custom smooth scrollbar in official gold */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #F5F3EF;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-brand-gold);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-brand-gold);
+  filter: brightness(0.92);
+}
+

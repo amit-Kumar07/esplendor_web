@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <rect width="120" height="120" rx="24" fill="#0E0D0C" />
+  <g transform="translate(-60, -42)">
+    <defs>
+      <linearGradient id="fav-gold" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#F7E2A9" />
+        <stop offset="48%" stop-color="#C5963B" />
+        <stop offset="100%" stop-color="#845914" />
+      </linearGradient>
+      <linearGradient id="fav-leaf" x1="0%" y1="0%" x2="0%" y2="100%">
+        <stop offset="0%" stop-color="#8BB865" />
+        <stop offset="100%" stop-color="#4B702D" />
+      </linearGradient>
+      <mask id="fav-mask">
+        <rect width="240" height="240" fill="#ffffff" />
+        <path d="M 102 153 L 102 136 C 102 108 111 94 120 94 C 129 94 138 108 138 136 L 138 153 Z" fill="#000000" />
+      </mask>
+    </defs>
+    <g mask="url(#fav-mask)">
+      <path d="M 76 150 L 76 72 L 91 54 L 91 150 Z" fill="url(#fav-gold)" />
+      <path d="M 97 150 L 97 54 L 112 36 L 112 150 Z" fill="url(#fav-gold)" />
+      <path d="M 117 150 L 117 24 L 120 12 L 123 24 L 123 150 Z" fill="url(#fav-gold)" />
+      <path d="M 128 150 L 128 36 L 143 54 L 143 150 Z" fill="url(#fav-gold)" />
+      <path d="M 149 150 L 149 54 L 164 72 L 164 150 Z" fill="url(#fav-gold)" />
+    </g>
+    <path d="M 120 98 C 108 112 105 130 120 144 C 135 130 132 112 120 98 Z" fill="url(#fav-leaf)" />
+    <path d="M 120 100 L 120 149" stroke="#274116" stroke-width="1.6" stroke-linecap="round" />
+    <rect x="68" y="153" width="104" height="4.5" rx="0.5" fill="url(#fav-gold)" />
+    <rect x="68" y="161" width="104" height="4.5" rx="0.5" fill="url(#fav-gold)" />
+    <rect x="68" y="169" width="104" height="4.5" rx="0.5" fill="url(#fav-gold)" />
+  </g>
+</svg>
